@@ -13,4 +13,4 @@ gradle assembleDebug
 
 APK được tạo tại `app/build/outputs/apk/debug/app-debug.apk`.
 
-GitHub Actions tự build mỗi lần push lên `main`, hoặc chạy thủ công. Tải APK trong phần **Artifacts** của lần chạy. Khi push tag phiên bản dạng `v1.2.0`, APK cũng được đính kèm trong GitHub Release.
+GitHub Actions tự build mỗi lần push lên `main`, hoặc chạy thủ công. Tải APK trong phần **Artifacts** của lần chạy. Khi push tag phiên bản dạng `v1.3.0`, APK cũng được đính kèm trong GitHub Release.
