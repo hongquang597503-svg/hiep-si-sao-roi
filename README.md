@@ -11,3 +11,7 @@ Có 100 màn với bố cục được tạo theo số màn, năm bảng màu, g
 
 ## PixelFx
 Các hiệu ứng chém, va chạm và thu thập được dựng cho game theo phong cách pixel VFX, lấy cảm hứng từ thư viện [PixelFx](https://github.com/patch-gg/pixelfx) của Patch. Dự án PixelFx phát hành theo giấy phép MIT; game này ghi nguồn tham khảo và không đóng gói mã nguồn thư viện.
+
+## Bản Android ngang
+
+APK Android khóa màn hình ở chế độ ngang, dùng canvas 960×540. Bản mới có sao băng, chuyển động nhân vật và quái vật mượt hơn, gia tốc/trọng lực theo thời gian, nhún khi tiếp đất và quái vật bật lùi khi bị đánh.

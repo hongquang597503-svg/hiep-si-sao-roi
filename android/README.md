@@ -1,16 +1,16 @@
 # Android APK
 
-This is a lightweight Android WebView shell around the browser game. The game files are copied into `app/src/main/assets` so the core game works offline.
+Ứng dụng Android dùng WebView toàn màn hình để chạy game ngoại tuyến. Màn hình khóa ngang; canvas game render ở 960×540.
 
-## Build locally
+## Build cục bộ
 
-Requires JDK 17, Android SDK platform 35, and Gradle 8.9:
+Cần JDK 17, Android SDK platform 35 và Gradle 8.9:
 
 ```sh
 cd android
 gradle assembleDebug
 ```
 
-The APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
+APK được tạo tại `app/build/outputs/apk/debug/app-debug.apk`.
 
-GitHub Actions builds this APK on each push to `main` and on manual runs. Download it from the run's **Artifacts** section. Creating and pushing a version tag such as `v1.0.0` also attaches the APK to a GitHub Release.
+GitHub Actions tự build mỗi lần push lên `main`, hoặc chạy thủ công. Tải APK trong phần **Artifacts** của lần chạy. Khi push tag phiên bản dạng `v1.2.0`, APK cũng được đính kèm trong GitHub Release.
